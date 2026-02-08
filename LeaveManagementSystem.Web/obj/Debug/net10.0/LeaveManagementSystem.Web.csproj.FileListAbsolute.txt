@@ -403,3 +403,4 @@
 /Users/umitcanyucesoy/aspnetcore/LeaveManagementSystem/LeaveManagementSystem/LeaveManagementSystem.Web/obj/Debug/net10.0/LeaveManagementSystem.Web.genruntimeconfig.cache
 /Users/umitcanyucesoy/aspnetcore/LeaveManagementSystem/LeaveManagementSystem/LeaveManagementSystem.Web/obj/Debug/net10.0/ref/LeaveManagementSystem.Web.dll
 /Users/umitcanyucesoy/aspnetcore/LeaveManagementSystem/LeaveManagementSystem/LeaveManagementSystem.Web/bin/Debug/net10.0/AutoMapper.dll
+/Users/umitcanyucesoy/aspnetcore/LeaveManagementSystem/LeaveManagementSystem/LeaveManagementSystem.Web/obj/Debug/net10.0/LeaveManagementSystem.Web.sourcelink.json
